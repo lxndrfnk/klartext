@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# Models and outputs (optional, später sinnvoll)
+models/
+data/
